@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://c68jqjxb1thv7"]
+
+[ext_resource type="Script" path="res://Code/FamilyNode.gd" id="1_n1jxl"]
+
+[node name="FamilyNode" type="Node2D"]
+script = ExtResource("1_n1jxl")
+
+[node name="TileMap" type="TileMap" parent="."]
+format = 2
